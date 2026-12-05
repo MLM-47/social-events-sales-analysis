@@ -1,8 +1,6 @@
-# social-events-sales-analysis
-
 # Social Events Sales Data Cleaning & Seasonal Analysis (CRISP-DM)
 
-An end-to-end data cleaning and exploratory sales analysis project for an event organizing company in Kenya, built using **Python, Pandas, NumPy, Matplotlib, and Seaborn** following the **CRISP-DM (Cross-Industry Standard Process for Data Mining)** framework.
+This is an end-to-end data cleaning and exploratory sales analysis project for an event organizing company in Kenya, built using **Python, Pandas, NumPy, Matplotlib, and Seaborn** following the **CRISP-DM (Cross-Industry Standard Process for Data Mining)** framework.
 
 ---
 
