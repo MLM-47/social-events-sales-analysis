@@ -2,11 +2,6 @@
 
 # Social Events Sales Data Cleaning & Seasonal Analysis (CRISP-DM)
 
-![Python](https://shields.io)
-![Pandas](https://shields.io)
-![NumPy](https://shields.io)
-![Methodology](https://shields.io)
-
 An end-to-end data cleaning and exploratory sales analysis project for an event organizing company in Kenya, built using **Python, Pandas, NumPy, Matplotlib, and Seaborn** following the **CRISP-DM (Cross-Industry Standard Process for Data Mining)** framework.
 
 ---
@@ -146,6 +141,6 @@ Automated data quality assertions and business logic checks confirm:
 ---
 
 ## Author
-**[Your Name]**  
-- GitHub: [@<YOUR-USERNAME>](https://github.com<YOUR-USERNAME>)  
+**Mike Levix**  
+- GitHub: [@<https://github.com/MLM-47>]
 - Medium Article: [Read the full walkthrough on Medium](#)
