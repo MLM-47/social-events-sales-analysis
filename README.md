@@ -73,7 +73,7 @@ While auditing `social_events_sales.csv` I uncovered several real-world data qua
 ### 3. Data Preparation
 Using **Pandas** and **NumPy**, I was able to do some cleaning and execute the following transformations:
 - **Deduplication:** Droped repeated `booking_id` entries while preserving the first valid record.
-- **Text Standardization:** Normalized whitespace/casing and mapped all variants into the 8 event categories and 5 cities (*Nairobi, Mombasa, Kisumu, Nakuru, Eldoret*).
+- **Text Standardization:** Normalized whitespace/casing and mapped all variants into the 8 event categories and 7 cities (*Nairobi, Mombasa, Kisumu, Nakuru, Eldoret,Naivasha,Kiambu*).
 - **Numeric Sanitization & Imputation:** I also Striped currency prefixes and commas via regex, converted accidental negatives using `.abs()`, and imputed missing prices using each category's **median package price** so high-ticket weddings do not skew smaller social parties.
 - **Feature Engineering:** Parsed mixed date strings with `pd.to_datetime(..., format="mixed")` and used `np.select()` to map dates into four seasonal windows:
   - `Q1: Festive & Dry Peak (Dec-Feb)`
