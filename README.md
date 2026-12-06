@@ -141,7 +141,8 @@ Automated data quality assertions and business logic checks confirm:
 ## Author
 **Mike Levix**
 - GitHub: [@MLM-47](https://github.com)
-- Medium: [Cleaning Messy Event Sales Data Using Python, Pandas, NumPy, and CRISP-DM](https://medium.com)
+- Medium: [Cleaning Messy Event Sales Data Using Python, Pandas, NumPy, and CRISP-DM](https://medium.com/@mlevix23/cleaning-messy-event-sales-data-using-python-pandas-numpy-and-crisp-dm-424236e98572)
+
 
 
 
