@@ -141,5 +141,5 @@ Automated data quality assertions and business logic checks confirm:
 ## Author
 **Mike Levix**  
 - GitHub: [@<https://github.com/MLM-47>]
-- Medium Article: [https://medium.com/@mlevix23/cleaning-messy-event-sales-data-using-python-pandas-numpy-and-crisp-dm-424236e98572?sharedUserId=mlevix23](#)
+- Medium Article: [https://medium.com/@mlevix23/cleaning-messy-event-sales-data-using-python-pandas-numpy-and-crisp-dm-424236e98572?sharedUserId=mlevix23]
 
